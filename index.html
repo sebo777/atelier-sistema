@@ -47,7 +47,7 @@
 </div>
 <script>
 /* Pega aquí la URL de tu WordPress, sin / al final. */
-const API_BASE=(window.API_BASE||'https://TU-DOMINIO-WORDPRESS.com/wp-json/sc/v1');
+const API_BASE = 'http://localhost/lavado/wp-json/sc/v1';
 let token=localStorage.getItem('sc_token')||'', me=null, services=[], locations=[], appointments=[], schedule={};
 const $=s=>document.querySelector(s);
 function headers(){return {'Content-Type':'application/json','Authorization':'Bearer '+token}}
